@@ -1,8 +1,8 @@
-# 概论刷题
+# XiGai-quiz
 
 《习近平新时代中国特色社会主义思想概论》课后练习题刷题站，共 **145 题 / 13 个章节**。
 
-在线访问：<https://kilimanjaror-06.github.io/xigai-shuati/>
+在线访问：<https://kilimanjaror-06.github.io/XiGai-quiz/>
 
 ## 功能
 
